@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title></title>
+<style>
+  @page { size: A4; margin: 14mm 16mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 9.5pt;
+    line-height: 1.35;
+    color: #1a1a1a;
+  }
+  h1 {
+    font-size: 20pt;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #111;
+    margin-bottom: 2px;
+  }
+  .title {
+    font-size: 11pt;
+    color: #2563eb;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .contact {
+    font-size: 8.5pt;
+    color: #444;
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+  .contact a { color: #2563eb; text-decoration: none; }
+  h2 {
+    font-size: 10.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #111;
+    border-bottom: 1.5px solid #2563eb;
+    padding-bottom: 2px;
+    margin: 10px 0 6px 0;
+  }
+  h3 {
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: #111;
+    margin: 7px 0 1px 0;
+  }
+  .job-meta {
+    font-size: 8.5pt;
+    color: #555;
+    font-style: italic;
+    margin-bottom: 3px;
+  }
+  .subsection {
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #333;
+    margin: 4px 0 2px 0;
+  }
+  p { margin-bottom: 4px; }
+  ul {
+    margin: 2px 0 5px 14px;
+    padding: 0;
+  }
+  li { margin-bottom: 2px; }
+  .tech {
+    font-size: 8.5pt;
+    color: #444;
+    margin: 3px 0 6px 0;
+  }
+  .tech strong { color: #333; }
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 16px;
+    font-size: 8.5pt;
+    margin-bottom: 4px;
+  }
+  .skills-grid div { margin-bottom: 2px; }
+  .skills-grid strong { color: #333; }
+  .summary { font-size: 9pt; color: #333; }
+</style>
+</head>
+<body>
+
+<h1>SVETOZAR DIMITROV</h1>
+<div class="title">Lead Software Engineer</div>
+<div class="contact">
+  Plovdiv, Bulgaria &middot; ul. &quot;Anton Papazov&quot; 7, 4000 Plovdiv<br>
+  sv.k.dimitrov@gmail.com &middot; +359 883 474 074<br>
+  LinkedIn: <a href="https://linkedin.com/in/svetozar-dimitrov-439593203">linkedin.com/in/svetozar-dimitrov-439593203</a>
+</div>
+
+<h2>Professional Summary</h2>
+<p class="summary">
+  Lead Software Engineer with 10+ years of experience building and scaling backend systems, web platforms, and data-driven solutions.
+  Strong background in Python (Django, FastAPI, Flask), cloud architecture on AWS, and full-stack development.
+  Proven track record in technical leadership, legacy system stabilization, platform modernization, and delivering measurable performance improvements.
+  Experienced across fintech, healthcare, media/TV, and enterprise SaaS domains.
+</p>
+
+<h2>Work Experience</h2>
+
+<h3>Lead Software Engineer &mdash; Coolbox</h3>
+<div class="job-meta">April 2025 &ndash; Present</div>
+<p>Leading the technical direction and development of a large-scale TV platform as the main technical owner, responsible for software solutions, architecture decisions, and communication between business stakeholders and engineering teams.</p>
+
+<div class="subsection">Technical Leadership &amp; Solution Ownership</div>
+<ul>
+  <li>Owned end-to-end technical direction from business requirements analysis and architecture design through implementation and delivery.</li>
+  <li>Served as the primary technical point of contact between business stakeholders, product, and engineering teams.</li>
+  <li>Translated business needs into scalable technical solutions balancing performance, maintainability, and delivery timelines.</li>
+  <li>Led a cross-functional engineering team of 6 developers (3 Backend, 3 Frontend).</li>
+  <li>Built the engineering interview process, defined technical evaluation criteria, and conducted interviews for Backend (Python) and Frontend (React) engineers.</li>
+  <li>Mentored developers and introduced engineering standards, code review practices, and software quality improvements.</li>
+</ul>
+
+<div class="subsection">Legacy Django Stabilization &amp; Euro Migration</div>
+<ul>
+  <li>Led stabilization of a production legacy Django platform, addressing technical debt, critical bugs, and reliability issues to ensure stable day-to-day operations during a major business transition.</li>
+  <li>Owned the Euro migration initiative across backend services, including pricing, billing, subscriptions, and payment-related workflows.</li>
+  <li>Analyzed and refactored legacy Django business logic to support dual-currency handling, data consistency, and safe cutover to Euro-based operations.</li>
+  <li>Coordinated cross-team changes across backend, frontend, and external integrations to minimize downtime and regression risk during the currency transition.</li>
+  <li>Introduced safer release practices, regression checks, and targeted fixes in high-risk legacy modules to improve platform stability under production load.</li>
+</ul>
+
+<div class="subsection">Backend Architecture &amp; Platform Modernization</div>
+<ul>
+  <li>Led modernization of the production TV platform by migrating backend services from Django to FastAPI.</li>
+  <li>Introduced event-driven architecture using Server-Sent Events (SSE), Observer Pattern, and internal event-driven workflows.</li>
+  <li>Implemented asynchronous integrations with internal activation systems using Python asyncio.</li>
+  <li>Improved application performance approximately 3&times; through architectural improvements and system optimization.</li>
+  <li>Reduced execution time of critical business processes by up to 50%.</li>
+</ul>
+
+<div class="subsection">AI-Driven Solutions</div>
+<ul>
+  <li>Collaborated with an external AI engineering team to deliver an AI-driven address intelligence solution.</li>
+  <li>Designed backend integrations for address normalization, intelligent search, and validation.</li>
+  <li>Coordinated technical requirements between business needs and AI solution implementation.</li>
+</ul>
+
+<div class="subsection">DevOps &amp; Engineering Practices</div>
+<ul>
+  <li>Introduced Docker-based CI/CD pipelines with automated deployments.</li>
+  <li>Improved release processes, development workflows, and system reliability.</li>
+</ul>
+<div class="tech"><strong>Tech Stack:</strong> Python, FastAPI, Django, PostgreSQL, Redis, AsyncIO, SSE, Docker, CI/CD, AWS, React Native, REST APIs, AI Services</div>
+
+<h3>Software Engineer &mdash; Transact Digital</h3>
+<div class="job-meta">October 2024 &ndash; April 2025</div>
+<div class="subsection">Python Projects</div>
+<ul>
+  <li><strong>Crawling Application:</strong> Developed a web crawling application using LangChain (RecursiveUrlLoader) and BeautifulSoup4 to fetch, process, and summarize web content.</li>
+  <li><strong>Data Transformation Tool:</strong> Built a solution to compare and process large datasets, enabling seamless data transfer between storage systems.</li>
+  <li><strong>Data Manipulation Tool:</strong> Created an ETL processor for SQL, JSON, and CSV files, routing processed data to databases, storage, or cloud.</li>
+</ul>
+<div class="tech"><strong>Tech Stack:</strong> Python, SQLAlchemy, Pandas, AWS (Lambda, S3, Cognito, Aurora PostgreSQL, DynamoDB), Terraform, Docker, BeautifulSoup, LangChain</div>
+<div class="subsection">Node.js Project</div>
+<ul>
+  <li><strong>External Service Communication:</strong> Developed a Node.js service to manage communication with external service providers and ensure reliable integrations.</li>
+</ul>
+<div class="tech"><strong>Tech Stack:</strong> Node.js, AWS Lambda, Knex, External API integrations, Terraform, Docker</div>
+
+<h3>Software Engineer &mdash; Audience Platform</h3>
+<div class="job-meta">May 2021 &ndash; June 2024</div>
+<ul>
+  <li>Developed backend systems for web applications using Django/Python and PostgreSQL.</li>
+  <li><strong>Precisca (Healthcare Platform):</strong> Led development of a healthcare platform on AWS with Docker. Connected users with specialized US doctors for second opinions. Integrated Stripe and HubSpot.</li>
+  <li><strong>AdSuite (SaaS Platform):</strong> Contributed to an advertising workflow platform, focusing on business logic and feature optimization in a Django REST API monolith.</li>
+  <li>Built system monitoring and user management applications using FastAPI and JWT authentication.</li>
+  <li>Led development of Snowflake reporting services and templates with complex SQL queries and JSON configurations.</li>
+  <li>Integrated Flask-based Snowflake ETL processes to generate reports stored in DynamoDB and Amazon S3.</li>
+  <li>Used DynamoDB for configuration storage and AWS Lambda with Apache Airflow for cron-based scheduling.</li>
+  <li>Mentored team members and contributed to successful project delivery across multiple initiatives.</li>
+</ul>
+<div class="tech"><strong>Tech Stack:</strong> Python, Django, FastAPI, Flask, PostgreSQL, Snowflake, DynamoDB, AWS, Docker, Stripe, HubSpot, Apache Airflow</div>
+
+<h3>Full Stack Developer &mdash; ICB</h3>
+<div class="job-meta">February 2021 &ndash; May 2021</div>
+<ul>
+  <li>Designed, developed, and maintained custom .NET applications for business management and control.</li>
+  <li>Delivered robust, scalable solutions with a focus on performance, security, and usability.</li>
+</ul>
+<div class="tech"><strong>Tech Stack:</strong> .NET, C#</div>
+
+<h3>Full Stack Developer &mdash; rsc.bg</h3>
+<div class="job-meta">December 2017 &ndash; January 2021</div>
+<ul>
+  <li>Developed and maintained web applications for Austrian client Learn Champ, based on the open-source Totara LMS.</li>
+  <li>Customized themes, developed plugins and integrations using HTML, CSS, jQuery, PHP, and MySQL.</li>
+  <li>Additional projects: Django museum administration app, PrestaShop plugin, Angular theme administration for Stork Express.</li>
+</ul>
+<div class="tech"><strong>Tech Stack:</strong> PHP, Django, Python, Angular, HTML, CSS, jQuery, MySQL</div>
+
+<h3>Full Stack Developer &mdash; bisoft.bg</h3>
+<div class="job-meta">October 2015 &ndash; December 2017</div>
+<ul>
+  <li>Developed web systems across administration, legal, and service domains.</li>
+  <li>Selected projects: Document Certifier, Identification System for Lawyers, Legal Aid Systems, District Court Plovdiv internal system, and multiple court/bar association websites.</li>
+</ul>
+<div class="tech"><strong>Tech Stack:</strong> .NET, C#, MySQL Server, MVC, .NET Core, Web Forms, JavaScript, CSS, HTML, jQuery</div>
+
+<h3>Full Stack Software Developer &mdash; collegeswimming.com</h3>
+<div class="job-meta">October 2014 &ndash; September 2015</div>
+<ul>
+  <li>Built a web platform for American swimmers to track times and statistics across swimming styles.</li>
+  <li>Implemented athlete profiles, team data, championship details, and college/university information.</li>
+</ul>
+<div class="tech"><strong>Tech Stack:</strong> Python, Django, Linux, HTML, CSS, JavaScript, MySQL</div>
+
+<h2>Technical Skills</h2>
+<div class="skills-grid">
+  <div><strong>Languages:</strong> Python, C#, PHP, JavaScript</div>
+  <div><strong>Frameworks:</strong> FastAPI, Flask, Django, .NET MVC/Core, Angular</div>
+  <div><strong>Databases:</strong> PostgreSQL, MySQL, SQL Server, Snowflake, DynamoDB, Redis</div>
+  <div><strong>Cloud &amp; DevOps:</strong> AWS, Docker, Terraform, CI/CD</div>
+  <div><strong>APIs &amp; Architecture:</strong> REST, Microservices, Event-Driven, SSE, AsyncIO</div>
+  <div><strong>Data &amp; ETL:</strong> Pandas, SQLAlchemy, Apache Airflow, JSON, XML</div>
+  <div><strong>Tools:</strong> Git, Bitbucket, Jira, Stripe, HubSpot, LangChain</div>
+  <div><strong>Web:</strong> HTML, CSS, Bootstrap, jQuery</div>
+</div>
+
+<h2>Education</h2>
+<h3>Master's Degree &mdash; Software Engineering</h3>
+<div class="job-meta">Plovdiv University &quot;Paisii Hilendarski&quot; &middot; September 2013 &ndash; September 2014</div>
+<h3>Bachelor's Degree &mdash; Bioinformatics</h3>
+<div class="job-meta">Plovdiv University &quot;Paisii Hilendarski&quot; &middot; September 2009 &ndash; September 2013</div>
+
+<h2>References</h2>
+<p>Available upon request.</p>
+
+</body>
+</html>
